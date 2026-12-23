@@ -1,0 +1,48 @@
+---
+title: "【2026-12-23】今週の株主優待 新設・変更・廃止まとめ"
+date: 2026-12-23
+category: "株主優待"
+tags: ["株主優待", "適時開示", "投資"]
+description: "2026-12-23時点で新設7件・変更7件・廃止0件。TDnet適時開示から集計。"
+draft: false
+---
+本ページは **2026-12-23** 時点のTDnet（適時開示）の公開情報をもとに、株主優待の新設・変更・廃止をまとめた無料の週次リストです。
+
+## 🆕 株主優待の新設
+| 会社 | 開示 | 詳細 |
+|---|---|---|
+| ｒｏｂｏｔ　ｈｏｍｅ | 株主優待制度の新設に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598625.pdf) |
+| 野村不ＨＤ | 株主優待制度の新設に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599344.pdf) |
+| ソケッツ | 重複上場記念株主優待実施に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261209593635.pdf) |
+| Ｇ－ブティックス | 株主優待制度の新設に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261216597603.pdf) |
+| Ｇ－イシン | 株主還元方針（DOE）の策定、配当予想の修正（初配当・記念配当）及び株主優待制度の導入に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261215596621.pdf) |
+| Ｇ－イシン | 株主還元方針（DOE）の策定、配当予想の修正（初配当・記念配当）及び株主優待制度の導入に関する補足説明資料 | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261215596635.pdf) |
+| Ｇ－リビンＴ | 新領域「住生活リアル事業」参入記念株主優待実施に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261215597299.pdf) |
+
+## 🔧 株主優待の変更・拡充
+| 会社 | 開示 | 詳細 |
+|---|---|---|
+| ハイマックス | 株主優待制度の一部変更（優待品目の変更）に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261216597710.pdf) |
+| オールアバウト | 株主優待制度の変更に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598828.pdf) |
+| 日空ビル | 株主優待制度の拡充及び株式分割後の新たな株主優待制度に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598299.pdf) |
+| コンドーテック | 株主優待制度の変更（拡充）に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598224.pdf) |
+| テレ東ＨＤ | 株主優待制度の一部変更に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261216597706.pdf) |
+| Ｇ－雨風太陽 | 株主優待制度の一部変更に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261216597496.pdf) |
+| Ｇ－ジェイック | 株主優待制度の変更（拡充）に関するお知らせ | [開示PDF](https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261214596389.pdf) |
+
+## ⚠️ 株主優待の廃止
+廃止はありません。
+
+## 株主優待ニュースの見方
+- **新設・拡充は買い材料**になりやすく、**廃止・改悪は売り材料**として意識されます。
+- 優待目的なら**権利確定日**を必ず確認を。詳細・条件は各社の開示資料が一次情報です。
+- 本ページはタイトルの集計です。優待の内容は必ず公式の開示でご確認ください。
+
+## 📩 毎週メールで受け取る
+株主優待の新設・改悪を毎週まとめてお届けします（無料）。
+
+👉 [無料で購読する](#)
+
+---
+
+※本ページはTDnet（適時開示）の公開情報の集計です。詳細・正確な内容は各社の開示資料をご確認ください。
